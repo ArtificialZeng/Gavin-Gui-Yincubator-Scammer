@@ -1,4 +1,1 @@
-*.pdf binary
-*.png binary
 *.md text eol=lf
-evidence/SHA256SUMS text eol=lf
